@@ -1,0 +1,6 @@
+{
+  "name": "SharedRide",
+  "description": "Smart Campus Ride Sharing Platform helping university students and staff share rides to railway stations and airports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
