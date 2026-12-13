@@ -2,7 +2,7 @@
 # Shared-Ride
 =======
 # SharedRide — Smart Campus Ride Sharing Platform
-
+**Live Demo :** [https://Shared-Ride.vercel.app](https://shared-ridev2.vercel.app/)<br>
 SharedRide helps university students and staff travelling to railway stations and airports discover and coordinate shared rides based on pickup location, destination, and a **±30-minute departure window**.
 
 ## Technology Stack
